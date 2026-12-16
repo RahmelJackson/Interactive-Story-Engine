@@ -8,7 +8,7 @@
 
 ## Quick start
 
-1. **Download two files:** [Interactive_Story_Engine_R113.txt](Interactive_Story_Engine_R113.txt) (the rules) and [Zombie_Generator_Packet.txt](Zombie_Generator_Packet.txt) (a zombie survival story). To get everything at once, click **Code → Download ZIP** at the top of this page.
+1. **Download two files:** [Interactive_Story_Engine_R120.md](Interactive_Story_Engine_R120.md) (the rules) and [Zombie_Generator_Packet.txt](Zombie_Generator_Packet.txt) (a zombie survival story). To get everything at once, click **Code → Download ZIP** at the top of this page.
 2. **Open a new chat** in your AI app and upload both files.
 3. **Copy this message, paste it in, and send it:**
 
@@ -168,7 +168,7 @@ quiet scenes stay quiet; secrets stay secret; finish the moment, then the seven-
 
 | File | What it's for |
 | --- | --- |
-| [Interactive_Story_Engine_R113.txt](Interactive_Story_Engine_R113.txt) | The rules that run every story. Always upload this one. |
+| [Interactive_Story_Engine_R120.md](Interactive_Story_Engine_R120.md) | The rules that run every story. Always upload this one. |
 | [Zombie_Generator_Packet.txt](Zombie_Generator_Packet.txt) | A ready-to-play zombie survival story, different every time. |
 | [Story_Packet_Builder_R41.txt](Story_Packet_Builder_R41.txt) | A helper for making your own story packets. |
 
